@@ -25,4 +25,4 @@ The approved blueprint was not present in the workspace. The Day 1 sensor contra
 
 ## GitHub status
 
-The project folder had no Git repository or remote configured, so no push has been made. A root `.gitignore` was added to exclude environments, build output, secrets and local SQLite databases. To publish, create an empty GitHub repository, then run the Git setup and push commands from the project folder using that repository's URL.
+The project folder initially had no Git repository or remote configured. A private repository was created at [github.com/adilpanghal2026-afk/watt-ai](https://github.com/adilpanghal2026-afk/watt-ai), and the project was pushed to the `main` branch. The root `.gitignore` excludes environments, build output, secrets and local SQLite databases.
